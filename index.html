@@ -64,7 +64,7 @@ section{padding:3.5rem 0;scroll-margin-top:1rem}
 .stage[aria-pressed="true"]{border-color:var(--c);box-shadow:inset 0 -6px 0 var(--c)}
 .bench{display:grid;grid-template-columns:1fr 1.3fr;gap:1.5rem;background:var(--panel);border-radius:18px;padding:1.5rem}
 .bench>div{min-width:0}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0 1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-:none;margin:1rem 0 1.5rem}
 .chips li{border:2px solid var(--accent);border-radius:99px;padding:.2rem .9rem;font-weight:700}
 .console{background:#120d24;color:#e9e4ff;border-radius:12px;padding:1rem}
 .console pre{min-height:12rem;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem;margin:1rem 0}
@@ -86,7 +86,7 @@ section{padding:3.5rem 0;scroll-margin-top:1rem}
 #message{min-height:5rem;margin:.75rem 0 1.25rem}
 
 /* How I test */
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem;list-style:none}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem;list-:none}
 .step{width:100%;height:100%;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:1rem .5rem;font-weight:700}
 .step b{display:grid;place-items:center;width:3rem;height:3rem;margin:0 auto .5rem;border:2px solid var(--accent);border-radius:50%;font-size:1.4rem}
 .step:hover,.step[aria-pressed="true"]{border-color:var(--accent)}
@@ -124,6 +124,9 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted)}
   html{scroll-behavior:auto}
   .stage,.bar i{transition:none}
 }
+.links .btn{transition:background-color .2s,color .2s}
+.links .btn:hover,.links .btn:focus-visible{background:var(--accent);color:var(--on-accent)}
+@media (prefers-reduced-motion:reduce){.links .btn{transition:none}}
 </style>
 </head>
 <body>
@@ -259,7 +262,6 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted)}
       <a class="btn solid" href="mailto:diveshjain745@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/divesh-jain-72a879202/">LinkedIn</a>
       <a class="btn" href="https://github.com/imdiveshjain">GitHub</a>
-      <a class="btn" href="https://x.com/imdiveshjain">X</a>
       <a class="btn" href="Divesh_Jain_Resume.pdf" target="_blank" rel="noopener">View resume</a>
     </div>
   </section>
